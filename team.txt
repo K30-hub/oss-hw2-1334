@@ -1,3 +1,3 @@
 project: oss-hw2-1334
 owner: kimseyoung
-status: draft
+status: main-kimseyoung
